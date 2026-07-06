@@ -56,7 +56,7 @@ const designers = [
 
 export function DesignerIndex() {
   return (
-    <section className="mx-auto max-w-4xl px-6 pt-section text-center">
+    <section id="designers" className="mx-auto max-w-4xl px-6 pt-section text-center">
       <Reveal>
         <p className="label">Under one roof</p>
         <ul className="mx-auto mt-8 flex max-w-2xl flex-wrap justify-center gap-x-6 gap-y-2 font-serif text-xl leading-relaxed text-ink md:gap-x-8 md:text-2xl">

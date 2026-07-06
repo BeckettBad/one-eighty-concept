@@ -17,6 +17,11 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Anchored sections land below the fixed nav */
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
 body {
   background: var(--paper);
   color: var(--ink);
